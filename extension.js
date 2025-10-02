@@ -25,14 +25,19 @@ const BINDINGS = [
     command: 'chromium'
   },
   {
-    shortcut: '<Super>e',
+    shortcut: '<Super>t',
     title: 'gnome-text-editor',
     command: 'gnome-text-editor'
   },
   {
-    shortcut: '<Super>f',
+    shortcut: '<Super>e',
     title: 'nautilus',
     command: 'nautilus'
+  },
+  {
+    shortcut: '<Super>r',
+    title: 'jetbrains-rubymine',
+    command: '/opt/RubyMine-2024.3/bin/rubymine'
   },
   // More bindings can be added, for example:
   // {
