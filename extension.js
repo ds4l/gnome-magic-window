@@ -22,7 +22,7 @@ const BINDINGS = [
   {
     shortcut: '<Super>w',
     title: 'Chromium',
-    command: 'chromium'
+    command: 'chromium-browser'
   },
   {
     shortcut: '<Super>t',
