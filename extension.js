@@ -40,7 +40,7 @@ const BINDINGS = [
     command: 'gtk-launch jetbrains-rubymine'
   },
   {
-    shortcut: '<Super>m',
+    shortcut: '<Super>i',
     title: 'thunderbird',
     command: 'thunderbird'
   },
