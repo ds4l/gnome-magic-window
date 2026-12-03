@@ -25,12 +25,12 @@ const BINDINGS = [
     command: 'chromium-browser'
   },
   {
-    shortcut: '<Super>t',
+    shortcut: '<Super>e',
     title: 'gnome-text-editor',
     command: 'gnome-text-editor'
   },
   {
-    shortcut: '<Super>e',
+    shortcut: '<Super>f',
     title: 'nautilus',
     command: 'nautilus'
   },
