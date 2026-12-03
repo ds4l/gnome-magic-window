@@ -39,6 +39,16 @@ const BINDINGS = [
     title: 'jetbrains-rubymine',
     command: '/opt/RubyMine-2024.3/bin/rubymine'
   },
+  {
+    shortcut: '<Super>m',
+    title: 'thunderbird',
+    command: 'thunderbird'
+  },
+  {
+    shortcut: '<Super>t',
+    title: 'teams_for_linux',
+    command: 'flatpak run com.github.IsmaelMartinez.teams_for_linux'
+  },
   // More bindings can be added, for example:
   // {
   //   shortcut: 'F11',
