@@ -37,7 +37,7 @@ const BINDINGS = [
   {
     shortcut: '<Super>r',
     title: 'jetbrains-rubymine',
-    command: '/opt/RubyMine-2024.3/bin/rubymine'
+    command: 'gtk-launch jetbrains-rubymine'
   },
   {
     shortcut: '<Super>m',
@@ -47,7 +47,7 @@ const BINDINGS = [
   {
     shortcut: '<Super>t',
     title: 'teams_for_linux',
-    command: 'flatpak run com.github.IsmaelMartinez.teams_for_linux'
+    command: 'gtk-launch com.github.IsmaelMartinez.teams_for_linux'
   },
   // More bindings can be added, for example:
   // {
